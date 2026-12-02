@@ -174,25 +174,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-madsr-den-f023e655\/releases\/download\/v3\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-finance-glass-co-819e56d2",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-finance-glass-co-819e56d2",
-      "tag": "v5",
-      "name": "المحفظة",
-      "description": "ادارة المصروف والدخل",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-finance-glass-co-819e56d2.png?v=f3ceed71bad391e7",
-      "status": "published",
-      "packageName": "finance.glass.co",
-      "versionCode": 5,
-      "versionName": "1.0.0",
-      "sha256": "92c55fe2d180ae7add0d6f27d1da714f91fc3d088e51db693ed6b633dec2b7ef",
-      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
-      "notes": "ربط الحساب بكوكل وتسجيل الدخول الآمن",
-      "publishedAt": "2026-10-26",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v5\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-lord-of-the-rings-cf078e89",
       "owner": "sjadmsave",
       "repo": "apkstudio-lord-of-the-rings-cf078e89",
@@ -362,6 +343,25 @@
       "notes": "تحديث واجهة الهاتف والتنقّل، وتصميم أيقونة جديدة، وإضافة البحث ومعاينات الخطوط والصور إلى قوائم الاختيار.\nتصدير العقد ومرفقاته في ملف PDF واحد، وحفظ الصفحة المختارة بصيغة PNG بدقة تصل إلى 8K.",
       "publishedAt": "2026-11-27",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-oqood-car-house-3829ad9f\/releases\/download\/v4\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-finance-glass-co-819e56d2",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-finance-glass-co-819e56d2",
+      "tag": "v6",
+      "name": "المحفظة",
+      "description": "محفظة الكترونية",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-finance-glass-co-819e56d2.png?v=f3ceed71bad391e7",
+      "status": "published",
+      "packageName": "finance.glass.co",
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "sha256": "f0db67f9be141a7b3574cef1897049c125c86f760ae6379a9935da6a5ac66fa1",
+      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
+      "notes": "تحسينات في الجودة والحفظ والاداء",
+      "publishedAt": "2026-12-02",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v6\/app-release.apk"
     }
   ]
 }
