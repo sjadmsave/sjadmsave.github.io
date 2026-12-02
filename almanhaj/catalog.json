@@ -362,6 +362,25 @@
       "notes": "تحسينات في الجودة والحفظ والاداء",
       "publishedAt": "2026-12-02",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v6\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-zahr-al_rabi-0637a1fe",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-zahr-al_rabi-0637a1fe",
+      "tag": "v1",
+      "name": "زهر الربيع",
+      "description": "زهر الربيع كتاب",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-zahr-al_rabi-0637a1fe.png?v=a273bd3fd0037312",
+      "status": "published",
+      "packageName": "zahr.al_rabi",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "sha256": "8741f319b11010f7eaa41a83d908e8ffc07eea227177067bb00f43d9e6111713",
+      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
+      "notes": "كتاب زهر الربيع",
+      "publishedAt": "2026-12-02",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-zahr-al_rabi-0637a1fe\/releases\/download\/v1\/app-release.apk"
     }
   ]
 }
