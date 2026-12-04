@@ -174,25 +174,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-madsr-den-f023e655\/releases\/download\/v3\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-lord-of-the-rings-cf078e89",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-lord-of-the-rings-cf078e89",
-      "tag": "v2",
-      "name": "الأرض الوسطى",
-      "description": "الغاز سيد الخواتم",
-      "category": "ترفيه",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-lord-of-the-rings-cf078e89.png?v=b61b8fce5e5ea1cc",
-      "status": "published",
-      "packageName": "lord.of.the.rings",
-      "versionCode": 2,
-      "versionName": "1.0.0",
-      "sha256": "487e6251fc5ed558bff4c50d8ea939e6a5e594841b655d09e08d2dac31891d39",
-      "certificateSha256": "0906fc3cf53bef49e3133d1b025f1a0f067770eb52fb0d7270f0782497557a58",
-      "notes": "تطبيق جديد",
-      "publishedAt": "2026-10-28",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-lord-of-the-rings-cf078e89\/releases\/download\/v2\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-klemat-mu-cut-342f7a0a",
       "owner": "sjadmsave",
       "repo": "apkstudio-klemat-mu-cut-342f7a0a",
@@ -381,6 +362,25 @@
       "notes": "تحسين الاداء",
       "publishedAt": "2026-12-04",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-myapp-app3d547519-3d547519\/releases\/download\/v7\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-lord-of-the-rings-cf078e89",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-lord-of-the-rings-cf078e89",
+      "tag": "v3",
+      "name": "الأرض الوسطى",
+      "description": "الغاز سيد الخواتم",
+      "category": "ترفيه",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-lord-of-the-rings-cf078e89.png?v=b61b8fce5e5ea1cc",
+      "status": "published",
+      "packageName": "lord.of.the.rings",
+      "versionCode": 3,
+      "versionName": "1.0.0",
+      "sha256": "92d7c5c071e500b3d682e6b637375a2736bc4abccfc2016da1873d77a0c3a1af",
+      "certificateSha256": "0906fc3cf53bef49e3133d1b025f1a0f067770eb52fb0d7270f0782497557a58",
+      "notes": "تعديل هوية التطبيق",
+      "publishedAt": "2026-12-04",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-lord-of-the-rings-cf078e89\/releases\/download\/v3\/app-release.apk"
     }
   ]
 }
