@@ -345,25 +345,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v10\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-com-myapp-app3d547519-3d547519",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-com-myapp-app3d547519-3d547519",
-      "tag": "v7",
-      "name": "المنطق",
-      "description": "مدخل الى علم المنطق",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-myapp-app3d547519-3d547519.png?v=7d7bd36a9f0e9612",
-      "status": "published",
-      "packageName": "baserh.man",
-      "versionCode": 7,
-      "versionName": "2.1.2",
-      "sha256": "52093e1809dd09e58d6f5047ae1393a30e5220b0146fea4d0aaeeca9a75f4156",
-      "certificateSha256": "0906fc3cf53bef49e3133d1b025f1a0f067770eb52fb0d7270f0782497557a58",
-      "notes": "تحسين الاداء",
-      "publishedAt": "2026-12-04",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-myapp-app3d547519-3d547519\/releases\/download\/v7\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-lord-of-the-rings-cf078e89",
       "owner": "sjadmsave",
       "repo": "apkstudio-lord-of-the-rings-cf078e89",
@@ -400,6 +381,25 @@
       "notes": "....",
       "publishedAt": "2026-12-04",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-futuhat-al-makkiyya-4418957c\/releases\/download\/v2\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-com-myapp-app3d547519-3d547519",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-com-myapp-app3d547519-3d547519",
+      "tag": "v8",
+      "name": "المنطق",
+      "description": "مدخل الى علم المنطق",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-myapp-app3d547519-3d547519.png?v=7d7bd36a9f0e9612",
+      "status": "published",
+      "packageName": "baserh.man",
+      "versionCode": 8,
+      "versionName": "2.1.2",
+      "sha256": "48d11b6e593a33f419cc9584809a5105bea2c87cb21369edc76acde8b51f10e6",
+      "certificateSha256": "0906fc3cf53bef49e3133d1b025f1a0f067770eb52fb0d7270f0782497557a58",
+      "notes": "تحسينات \nدروس جديدة\nالاستقرار",
+      "publishedAt": "2026-12-04",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-myapp-app3d547519-3d547519\/releases\/download\/v8\/app-release.apk"
     }
   ]
 }
