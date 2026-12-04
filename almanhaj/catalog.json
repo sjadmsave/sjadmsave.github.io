@@ -381,6 +381,25 @@
       "notes": "تعديل هوية التطبيق",
       "publishedAt": "2026-12-04",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-lord-of-the-rings-cf078e89\/releases\/download\/v3\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-futuhat-al-makkiyya-4418957c",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-futuhat-al-makkiyya-4418957c",
+      "tag": "v2",
+      "name": "الفتوحات المكية",
+      "description": "كتاب الفتوحات المكية للشيخ الاكبر محيي الدين ابن عربي",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-futuhat-al-makkiyya-4418957c.png?v=43c183290e15396d",
+      "status": "published",
+      "packageName": "futuhat.al.makkiyya",
+      "versionCode": 2,
+      "versionName": "1.0.0",
+      "sha256": "19a16aa90b81ca1e0abe21244c6d7d74a1c62f25d17e064d4c851136a8e5367b",
+      "certificateSha256": "0906fc3cf53bef49e3133d1b025f1a0f067770eb52fb0d7270f0782497557a58",
+      "notes": "....",
+      "publishedAt": "2026-12-04",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-futuhat-al-makkiyya-4418957c\/releases\/download\/v2\/app-release.apk"
     }
   ]
 }
