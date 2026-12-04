@@ -326,25 +326,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-oqood-car-house-3829ad9f\/releases\/download\/v4\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-finance-glass-co-819e56d2",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-finance-glass-co-819e56d2",
-      "tag": "v6",
-      "name": "المحفظة",
-      "description": "محفظة الكترونية",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-finance-glass-co-819e56d2.png?v=f3ceed71bad391e7",
-      "status": "published",
-      "packageName": "finance.glass.co",
-      "versionCode": 6,
-      "versionName": "1.0.0",
-      "sha256": "f0db67f9be141a7b3574cef1897049c125c86f760ae6379a9935da6a5ac66fa1",
-      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
-      "notes": "تحسينات في الجودة والحفظ والاداء",
-      "publishedAt": "2026-12-02",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v6\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-zahr-al_rabi-0637a1fe",
       "owner": "sjadmsave",
       "repo": "apkstudio-zahr-al_rabi-0637a1fe",
@@ -381,6 +362,25 @@
       "notes": "تحسين الاداء",
       "publishedAt": "2026-12-02",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-myapp-app3d547519-3d547519\/releases\/download\/v6\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-finance-glass-co-819e56d2",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-finance-glass-co-819e56d2",
+      "tag": "v8",
+      "name": "المحفظة",
+      "description": "ادارة المصروف",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-finance-glass-co-819e56d2.png?v=f3ceed71bad391e7",
+      "status": "published",
+      "packageName": "finance.glass.co",
+      "versionCode": 8,
+      "versionName": "1.0.0",
+      "sha256": "294a68340d6be7fb9e7a0cbe8b9ea6afba4b3003ba099210c7e80c1ce1153ac5",
+      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
+      "notes": "تحسينات في الاداء",
+      "publishedAt": "2026-12-04",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v8\/app-release.apk"
     }
   ]
 }
