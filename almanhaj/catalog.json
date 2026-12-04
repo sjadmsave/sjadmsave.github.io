@@ -367,20 +367,20 @@
       "id": "sjadmsave\/apkstudio-finance-glass-co-819e56d2",
       "owner": "sjadmsave",
       "repo": "apkstudio-finance-glass-co-819e56d2",
-      "tag": "v8",
+      "tag": "v10",
       "name": "المحفظة",
-      "description": "ادارة المصروف",
+      "description": "",
       "category": "أدوات",
       "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-finance-glass-co-819e56d2.png?v=f3ceed71bad391e7",
       "status": "published",
       "packageName": "finance.glass.co",
-      "versionCode": 8,
-      "versionName": "1.0.0",
-      "sha256": "294a68340d6be7fb9e7a0cbe8b9ea6afba4b3003ba099210c7e80c1ce1153ac5",
+      "versionCode": 10,
+      "versionName": "1.0.1",
+      "sha256": "76a8af6fcf96e225e615aceab25f4a8e94e7eee9f92f2e641f3056158cff8745",
       "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
-      "notes": "تحسينات في الاداء",
+      "notes": "تحسينات",
       "publishedAt": "2026-12-04",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v8\/app-release.apk"
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v10\/app-release.apk"
     }
   ]
 }
