@@ -438,6 +438,25 @@
       "notes": "....",
       "publishedAt": "2026-12-06",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mk-web-2cce27db\/releases\/download\/v18\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-mthaheb-aslam-e9aef930",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-mthaheb-aslam-e9aef930",
+      "tag": "v1",
+      "name": "المذاهب",
+      "description": "مدخل لدراسة المذاهب الإسلامية",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-mthaheb-aslam-e9aef930.png?v=a80dfbfde06700cf",
+      "status": "published",
+      "packageName": "mthaheb.aslam",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "sha256": "97929a5eea8826af7fc77c593434e14349a0b10ab42dcf6f2d9ff3f7f8d09a74",
+      "certificateSha256": "0906fc3cf53bef49e3133d1b025f1a0f067770eb52fb0d7270f0782497557a58",
+      "notes": "تحسينات في الاداء",
+      "publishedAt": "2026-12-06",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-mthaheb-aslam-e9aef930\/releases\/download\/v1\/app-release.apk"
     }
   ]
 }
