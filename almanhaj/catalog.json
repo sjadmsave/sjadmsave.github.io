@@ -193,25 +193,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-klemat-mu-cut-342f7a0a\/releases\/download\/v2\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-com-mnhj-noor-24b41968",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-com-mnhj-noor-24b41968",
-      "tag": "v4",
-      "name": "منهج النور",
-      "description": "من تراث الشهيد الصدر\nمسائل وفتاوى\nطبقا لفتاوى آية الله العظمى\nالشهيد السيد محمد الصدر",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-mnhj-noor-24b41968.png?v=fbb63cee94802655",
-      "status": "published",
-      "packageName": "com.mnhj.noor",
-      "versionCode": 4,
-      "versionName": "6.1.5",
-      "sha256": "f4c609aa2b3e4746e9f0e0343d1e3fcc009d199e453e37d00d5222b108e8b459",
-      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
-      "notes": "اصلاح الأخطاء",
-      "publishedAt": "2026-11-06",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v4\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-com-mahde-q-ef08b623",
       "owner": "sjadmsave",
       "repo": "apkstudio-com-mahde-q-ef08b623",
@@ -400,6 +381,25 @@
       "notes": "اصلاح المزامنة",
       "publishedAt": "2026-12-04",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v11\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-com-mnhj-noor-24b41968",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-com-mnhj-noor-24b41968",
+      "tag": "v5",
+      "name": "منهج النور",
+      "description": "المسائل الفقية للسيد الشهيد محمد محمد صادق الصدر",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-mnhj-noor-24b41968.png?v=fbb63cee94802655",
+      "status": "published",
+      "packageName": "com.mnhj.noor",
+      "versionCode": 5,
+      "versionName": "6.1.5",
+      "sha256": "7309414b5ac58c716c789b5655e03b2b672a94960b16ab45dee50dc7e5a8db68",
+      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
+      "notes": "تحسين الاداء والمظهر",
+      "publishedAt": "2026-12-06",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v5\/app-release.apk"
     }
   ]
 }
