@@ -386,20 +386,20 @@
       "id": "sjadmsave\/apkstudio-com-mnhj-noor-24b41968",
       "owner": "sjadmsave",
       "repo": "apkstudio-com-mnhj-noor-24b41968",
-      "tag": "v5",
+      "tag": "v9",
       "name": "منهج النور",
-      "description": "المسائل الفقية للسيد الشهيد محمد محمد صادق الصدر",
+      "description": "",
       "category": "أدوات",
       "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-mnhj-noor-24b41968.png?v=fbb63cee94802655",
       "status": "published",
       "packageName": "com.mnhj.noor",
-      "versionCode": 5,
+      "versionCode": 9,
       "versionName": "6.1.5",
-      "sha256": "7309414b5ac58c716c789b5655e03b2b672a94960b16ab45dee50dc7e5a8db68",
+      "sha256": "bf452a77eff692b2f9057979927909f9381cdda2be874a1be2547a17734d45e6",
       "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
-      "notes": "تحسين الاداء والمظهر",
+      "notes": "اصلاحات",
       "publishedAt": "2026-12-06",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v5\/app-release.apk"
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v9\/app-release.apk"
     }
   ]
 }
