@@ -419,6 +419,25 @@
       "notes": "....",
       "publishedAt": "2026-12-06",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-fusus-al-hikam-abead240\/releases\/download\/v2\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-deep-root-sd-db4891d6",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-deep-root-sd-db4891d6",
+      "tag": "v1",
+      "name": "الجذور الخفية",
+      "description": "",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-deep-root-sd-db4891d6.png?v=f08d58756be576cb",
+      "status": "published",
+      "packageName": "deep.root.sd",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "sha256": "b246e3f2a2c23f2d7445e637d01ef06c218192a754c2d3450405a1b45ee73a34",
+      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
+      "notes": ".....",
+      "publishedAt": "2026-12-06",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-deep-root-sd-db4891d6\/releases\/download\/v1\/app-release.apk"
     }
   ]
 }
