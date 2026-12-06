@@ -400,6 +400,25 @@
       "notes": "اصلاحات",
       "publishedAt": "2026-12-06",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v9\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-fusus-al-hikam-abead240",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-fusus-al-hikam-abead240",
+      "tag": "v2",
+      "name": "فصوص الحكم",
+      "description": "",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-fusus-al-hikam-abead240.png?v=0c0eb661072bf557",
+      "status": "published",
+      "packageName": "fusus.al.hikam",
+      "versionCode": 2,
+      "versionName": "1.0.0",
+      "sha256": "3f94332e01e762a469edd11be8a9d47d90040778be714a394e17cf3f65f5dd33",
+      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
+      "notes": "....",
+      "publishedAt": "2026-12-06",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-fusus-al-hikam-abead240\/releases\/download\/v2\/app-release.apk"
     }
   ]
 }
