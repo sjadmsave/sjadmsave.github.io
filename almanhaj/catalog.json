@@ -345,25 +345,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-finance-glass-co-819e56d2\/releases\/download\/v11\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-com-mnhj-noor-24b41968",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-com-mnhj-noor-24b41968",
-      "tag": "v9",
-      "name": "منهج النور",
-      "description": "",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-mnhj-noor-24b41968.png?v=fbb63cee94802655",
-      "status": "published",
-      "packageName": "com.mnhj.noor",
-      "versionCode": 9,
-      "versionName": "6.1.5",
-      "sha256": "bf452a77eff692b2f9057979927909f9381cdda2be874a1be2547a17734d45e6",
-      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
-      "notes": "اصلاحات",
-      "publishedAt": "2026-12-06",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v9\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-fusus-al-hikam-abead240",
       "owner": "sjadmsave",
       "repo": "apkstudio-fusus-al-hikam-abead240",
@@ -457,6 +438,25 @@
       "notes": "تطبيق جديد",
       "publishedAt": "2026-12-06",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-Serat-al-aemma-49563e9a\/releases\/download\/v4\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-com-mnhj-noor-24b41968",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-com-mnhj-noor-24b41968",
+      "tag": "v10",
+      "name": "منهج النور",
+      "description": "تطبيق منهج النور مكتبة رقمية مجانية تتيح لك تصفح وقراءة مؤلفات وفتاوى آية الله العظمى الشهيد السيد محمد محمد صادق الصدر (قدس سره) في واجهة عربية هادئة ومصممة للقراءة المريحة على الهاتف.\nأبرز المزايا:\n * المكتبة الكاملة: يضم ٢٩ كتابًا ومجموعة فقهية منسقة مع فهرس واضح للأبواب والفصول.\n * بحث سريع ودقيق: ابحث بالنص داخل الأسئلة والأجوبة والهوامش، أو انتقل مباشرة برقم المسألة داخل أي كتاب أو في جميع الكتب.\n * تجربة قراءة مخصصة: تحكم في حجم الخط ونوعه مع دعم كامل للوضع الداكن والفاتح.\n * المحفوظات والنسخ: احفظ المسائل المهمة للرجوع إليها لاحقًا، أو انسخ نص المسألة أو أي جزء محدد منها بضغطة واحدة.\n * المساعد الذكي وشرح المسائل: أداة مساعدة لفهم النصوص والبحث في المصادر الأصلية مع إظهار المرجع الأصلي لكل إجابة.\nتنويه: هذا التطبيق مبادرة تطوعية مستقلة لتسهيل الوصول إلى المحتوى، ولا يمثل جهة رسمية.",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-mnhj-noor-24b41968.png?v=fbb63cee94802655",
+      "status": "published",
+      "packageName": "com.mnhj.noor",
+      "versionCode": 10,
+      "versionName": "1.4.20",
+      "sha256": "1d496ac508bbb77b88edfb6922db57b19df8eabecc499c01e6e83b58a81a11da",
+      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
+      "notes": "تطوير المساعد الذكي وشرح المسائل: أداة مساعدة لفهم النصوص والبحث في المصادر الأصلية مع إظهار المرجع الأصلي لكل إجابة.",
+      "publishedAt": "2026-12-07",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v10\/app-release.apk"
     }
   ]
 }
