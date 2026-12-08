@@ -364,25 +364,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-fusus-al-hikam-abead240\/releases\/download\/v2\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-com-mk-web-2cce27db",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-com-mk-web-2cce27db",
-      "tag": "v18",
-      "name": "محل المفاتيح",
-      "description": "تطبيق ادارة المخزون",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-com-mk-web-2cce27db.png?v=95ddb61cd97d5a60",
-      "status": "published",
-      "packageName": "com.mk.web",
-      "versionCode": 18,
-      "versionName": "1.2.0.2",
-      "sha256": "5f9b500031a4cc90c06ea07c1dd5df56916107870ae8c182c728038b5e0112ad",
-      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
-      "notes": "....",
-      "publishedAt": "2026-12-06",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mk-web-2cce27db\/releases\/download\/v18\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/apkstudio-mthaheb-aslam-e9aef930",
       "owner": "sjadmsave",
       "repo": "apkstudio-mthaheb-aslam-e9aef930",
