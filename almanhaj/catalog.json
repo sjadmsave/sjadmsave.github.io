@@ -438,6 +438,25 @@
       "notes": "امكانية نشر تطبيق apk",
       "publishedAt": "2026-12-14",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/almanhaj-com-mnhj-apkstudio\/releases\/download\/v10949\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/almanhaj-com-neroha-saya",
+      "owner": "sjadmsave",
+      "repo": "almanhaj-com-neroha-saya",
+      "tag": "v140",
+      "name": "سايا",
+      "description": "مشاهدة الأفلام والمسلسلات",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-almanhaj-com-neroha-saya.png?v=64f93a0b4faf5a3a",
+      "status": "published",
+      "packageName": "com.neroha.saya",
+      "versionCode": 140,
+      "versionName": "2.0.130",
+      "sha256": "f48409bba4d9d8d993534d6ffc0c35fc5a3462c3ce592c1949999f53e4df7021",
+      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
+      "notes": "تطبيق مشاهدة الأفلام والمسلسلات",
+      "publishedAt": "2026-12-14",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/almanhaj-com-neroha-saya\/releases\/download\/v140\/app-release.apk"
     }
   ]
 }
