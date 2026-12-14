@@ -419,6 +419,25 @@
       "notes": "تطوير المساعد الذكي وشرح المسائل: أداة مساعدة لفهم النصوص والبحث في المصادر الأصلية مع إظهار المرجع الأصلي لكل إجابة.",
       "publishedAt": "2026-12-07",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-mnhj-noor-24b41968\/releases\/download\/v10\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/almanhaj-com-mnhj-apkstudio",
+      "owner": "sjadmsave",
+      "repo": "almanhaj-com-mnhj-apkstudio",
+      "tag": "v10949",
+      "name": "استوديو APK",
+      "description": "تغليف التطبيقات الى apk",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-almanhaj-com-mnhj-apkstudio.png?v=eef2ed1ded1ff66f",
+      "status": "published",
+      "packageName": "com.mnhj.apkstudio",
+      "versionCode": 10949,
+      "versionName": "9.9.2",
+      "sha256": "f8d6ad67dfe25026f8a5e04a736f98e51553b5a8ed45ee0f9212eab7c6afc0ae",
+      "certificateSha256": "1024770589c524469d23cfa5644d695e6adf7aaa58160b63c6b87dee5ffae416",
+      "notes": "امكانية نشر تطبيق apk",
+      "publishedAt": "2026-12-14",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/almanhaj-com-mnhj-apkstudio\/releases\/download\/v10949\/app-release.apk"
     }
   ]
 }
