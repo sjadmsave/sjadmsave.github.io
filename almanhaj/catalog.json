@@ -438,6 +438,25 @@
       "notes": "تحسين الاداء",
       "publishedAt": "2026-12-15",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-myapp-app394e585f-861bb793\/releases\/download\/v3\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-manhaj-alnoor-com-17410e80",
+      "tag": "v2",
+      "name": "منهج النور",
+      "description": "مكتبة كتب الشهيد السيد محمد محمد الصدر (قدس سره) للقراءة والبحث والسؤال من تراث الشهيد الصدر — مسائل وفتاوى طبقًا لفتاوى آية الله العظمى الشهيد السيد محمد الصدر",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-manhaj-alnoor-com-17410e80.png?v=2eb37b0fc8cda97c",
+      "status": "published",
+      "packageName": "manhaj.alnoor.com",
+      "versionCode": 2,
+      "versionName": "1.1.1",
+      "sha256": "caeea82d8d92c439e6fb3fe5b47e9ee565f0acae02bb9eac6c191446f3e046e5",
+      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
+      "notes": "اصدار جديد",
+      "publishedAt": "2026-12-20",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80\/releases\/download\/v2\/app-release.apk"
     }
   ]
 }
