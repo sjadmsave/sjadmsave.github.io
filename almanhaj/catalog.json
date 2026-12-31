@@ -457,6 +457,25 @@
       "notes": "اصلاح مشاكل المساعد الذكي",
       "publishedAt": "2026-12-28",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80\/releases\/download\/v3\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/almanhaj-prayers-sejo-app",
+      "owner": "sjadmsave",
+      "repo": "almanhaj-prayers-sejo-app",
+      "tag": "v35",
+      "name": "الصلاة",
+      "description": "رفيقك اليومي للصلوات الخمس: مواقيت، تسجيل بضغطة، دفتر قضاء، وأداء موجّه خطوة بخطوة نصًا وصوتًا.",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-almanhaj-prayers-sejo-app.png?v=7fe366d7c78c2a78",
+      "status": "published",
+      "packageName": "prayers.sejo.app",
+      "versionCode": 35,
+      "versionName": "2.26",
+      "sha256": "ef2c2246612449964e9ca9f56def577467a4cca7a5e3dacaad8f69541658a960",
+      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
+      "notes": "اصدار جديد",
+      "publishedAt": "2026-12-31",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/almanhaj-prayers-sejo-app\/releases\/download\/v35\/app-release.apk"
     }
   ]
 }
