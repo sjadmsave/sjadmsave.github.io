@@ -3,33 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#f9fbf8">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#dbeafe">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0a1630">
 <title>متجر التطبيقات</title>
 <style>
-:root{--bg:#f9fbf8;--card:#fff;--text:#17211a;--muted:#5c6b60;--line:#e2eae2;--accent:#1d7a4f;--accent2:#e7f4ec}
-@media(prefers-color-scheme:dark){:root{--bg:#0d120e;--card:#161d17;--text:#eef4ee;--muted:#a7b5a9;--line:#263128;--accent:#3fae74;--accent2:#1b2a20}}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}
-header{padding:28px 18px 14px;max-width:920px;margin:auto}
-h1{margin:0;font-size:30px}.sub{color:var(--muted);margin-top:6px}
-.search{max-width:920px;margin:8px auto;padding:0 18px}
-.search input{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);font-size:16px}
-main{max-width:920px;margin:auto;padding:14px 18px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
-.row{display:flex;gap:12px;align-items:center}.icon{width:58px;height:58px;border-radius:14px;object-fit:cover;background:var(--accent2)}
-.name{font-weight:700;font-size:18px}.meta{color:var(--muted);font-size:13px}
-.desc{color:var(--muted);line-height:1.7;flex:1}
-.chip{display:inline-block;background:var(--accent2);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
-.dl{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px;border-radius:13px}
-.dl.disabled{background:var(--line);color:var(--muted);cursor:not-allowed}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px 10px;line-height:1.9}
-footer{text-align:center;color:var(--muted);padding:0 18px 30px;font-size:13px}
+:root{--ink:#101828;--muted:#5b6b82;--glass:rgba(255,255,255,.55);--glass2:rgba(255,255,255,.72);--stroke:rgba(255,255,255,.65);--accent:#0e9f8a;--accent2:#2563eb;--gold:#d9a521}
+@media(prefers-color-scheme:dark){:root{--ink:#eef4ff;--muted:#a9b8cf;--glass:rgba(18,28,48,.5);--glass2:rgba(22,34,58,.68);--stroke:rgba(255,255,255,.16)}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;color:var(--ink);min-height:100vh;
+background:linear-gradient(160deg,#dbeafe 0,#e0f2fe 30%,#fef3c7 68%,#dcfce7 100%);background-attachment:fixed}
+@media(prefers-color-scheme:dark){body{background:linear-gradient(160deg,#0a1630 0,#0b2740 35%,#2a2110 72%,#0a2a22 100%)}}
+.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.34;pointer-events:none;z-index:0}
+.o1{width:420px;height:420px;background:#60a5fa;top:-140px;inset-inline-start:-100px}
+.o2{width:360px;height:360px;background:#fbbf24;top:32%;inset-inline-end:-140px;opacity:.24}
+.o3{width:380px;height:380px;background:#34d399;bottom:-160px;inset-inline-start:22%;opacity:.22}
+.wrap{max-width:1020px;margin:auto;padding:0 18px;position:relative;z-index:1}
+.glass{background:var(--glass);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);
+border:1px solid var(--stroke);box-shadow:0 18px 44px rgba(16,42,84,.14)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+:root{--glass:rgba(255,255,255,.88);--glass2:rgba(255,255,255,.94)}}
+@media(prefers-color-scheme:dark){@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+:root{--glass:rgba(18,28,48,.9);--glass2:rgba(22,34,58,.95)}}}
+header{padding:60px 0 30px;text-align:center}
+.mark{width:76px;height:76px;margin:auto;border-radius:24px;display:grid;place-items:center;font-size:38px;font-weight:900;color:#fff;
+background:linear-gradient(145deg,var(--accent2),var(--accent));box-shadow:0 16px 34px rgba(37,99,235,.35)}
+h1{margin:18px 0 8px;font-size:44px;letter-spacing:-1px}
+.tag{color:var(--muted);font-size:17px}
+.stats{display:inline-block;margin-top:24px;border-radius:999px;padding:9px 22px;color:var(--muted);font-size:14px}
+.stats b{color:var(--ink);font-size:15px}
+.tools{border-radius:24px;padding:12px;display:flex;gap:10px;margin-top:8px}
+.tools input{flex:1;border:0;background:transparent;color:var(--ink);font-size:17px;padding:10px;outline:none;min-width:0}
+.tools select{border:1px solid var(--stroke);background:var(--glass2);color:var(--ink);border-radius:14px;padding:8px 12px}
+.chips{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:20px 0 6px}
+.chip{border:1px solid var(--stroke);background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);
+border-radius:999px;padding:9px 20px;font-size:14.5px;cursor:pointer;transition:.15s;font-family:inherit}
+.chip:hover{transform:translateY(-2px)}.chip.on{background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;border-color:transparent;font-weight:800}
+main{padding:34px 0 70px}
+h2{font-size:23px;margin:10px 2px 16px}.h2sub{color:var(--muted);font-size:13.5px;font-weight:400}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-bottom:46px}
+.fcard{border-radius:28px;padding:24px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.fcard:before{content:"";position:absolute;inset:0;background:linear-gradient(150deg,rgba(37,99,235,.16),rgba(14,159,138,.1) 55%,rgba(217,165,33,.14));pointer-events:none}
+.fcard>*{position:relative}.fcard .icon{width:70px;height:70px;border-radius:19px}
+.badge{align-self:flex-start;background:linear-gradient(135deg,#f59e0b,var(--gold));color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:4px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:18px}
+.card{border-radius:26px;padding:24px;display:flex;flex-direction:column;gap:11px;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-5px);box-shadow:0 24px 48px rgba(16,42,84,.2)}
+.row{display:flex;gap:14px;align-items:center}
+.icon{width:64px;height:64px;border-radius:17px;object-fit:cover;box-shadow:0 8px 20px rgba(16,42,84,.18);flex:none}
+.icon.ph{display:grid;place-items:center;font-size:28px;font-weight:900;color:#fff;background:linear-gradient(145deg,var(--accent2),var(--accent))}
+.name{font-weight:850;font-size:19px}.meta{color:var(--muted);font-size:12.5px;margin-top:4px}
+.desc{color:var(--muted);line-height:1.85;flex:1;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.dl{display:block;text-align:center;background:linear-gradient(135deg,var(--accent2),var(--accent));color:#fff;text-decoration:none;font-weight:850;
+padding:13px 28px;border-radius:15px;box-shadow:0 10px 22px rgba(14,159,138,.32)}
+.dl.disabled{background:var(--glass2);color:var(--muted);box-shadow:none;cursor:not-allowed}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:64px 10px;line-height:2.1;border-radius:26px}
+footer{text-align:center;color:var(--muted);padding:0 16px 42px;font-size:13.5px;position:relative;z-index:1}
 </style>
 </head>
 <body>
-<header><h1 id="store-name">متجر التطبيقات</h1><div class="sub">تطبيقات أندرويد منشورة مباشرة من صاحب المتجر</div></header>
-<div class="search"><input id="q" type="search" placeholder="ابحث عن تطبيق"></div>
-<main id="apps"><div class="empty">جارٍ تحميل التطبيقات…</div></main>
-<footer>صُنع بواسطة APK Studio</footer>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<div class="wrap">
+<header>
+<div class="mark" id="store-mark" aria-hidden="true">م</div>
+<h1 id="store-name">متجر التطبيقات</h1>
+<div class="tag" id="store-tag">تطبيقات أندرويد منشورة مباشرة من صاحب المتجر، بلا وسيط</div>
+<div class="stats glass"><b id="stat-apps">…</b> تطبيقًا منشورًا · <b id="stat-cats">…</b> تصنيفات</div>
+</header>
+<div class="tools glass"><input id="q" type="search" placeholder="ابحث عن تطبيق…">
+<select id="sort" aria-label="ترتيب التطبيقات"><option value="new">الأحدث أولًا</option><option value="name">بالاسم</option></select></div>
+<div class="chips" id="chips"></div>
+<main>
+<section id="feat-wrap" hidden><h2>أحدث الإصدارات <span class="h2sub">آخر ما نُشر في المتجر</span></h2>
+<div class="feat" id="feat"></div></section>
+<h2>كل التطبيقات</h2>
+<section class="grid" id="apps"><div class="empty glass">جارٍ تحميل التطبيقات…</div></section>
+</main>
+</div>
+<footer id="store-foot">صُنع بواسطة APK Studio</footer>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // H10 — catalog fields are not trusted markup: a download link is shown
@@ -54,29 +104,115 @@ const safeIconUrl=v=>{
  }
 };
 let all=[];
+let cat='';
+const fmtDate=d=>{
+ const t=Date.parse(d);
+ if(!isFinite(t))return '';
+ try{return new Intl.DateTimeFormat('ar',{year:'numeric',month:'long',day:'numeric'}).format(new Date(t));}
+ catch(_){return String(d);}
+};
+const byNewest=(a,b)=>(Date.parse(b.publishedAt)||0)-(Date.parse(a.publishedAt)||0);
+function iconFallback(img){
+ const d=document.createElement('div');
+ d.className='icon ph';d.setAttribute('aria-hidden','true');
+ d.textContent=img.dataset.letter||'ت';
+ img.replaceWith(d);
+}
+function iconHtml(a){
+ const icon=safeIconUrl(a.icon);
+ const letter=String(a.name||'ت').trim().charAt(0)||'ت';
+ if(icon)return `<img class="icon" src="${esc(icon)}" alt="" loading="lazy" data-letter="${esc(letter)}" onerror="iconFallback(this)">`;
+ return `<div class="icon ph" aria-hidden="true">${esc(letter)}</div>`;
+}
+function metaHtml(a){
+ const parts=[];
+ if(a.versionName)parts.push('الإصدار '+esc(a.versionName));
+ const d=fmtDate(a.publishedAt);
+ if(d)parts.push('نُشر '+esc(d));
+ return parts.join(' · ');
+}
+function footHtml(a){
+ const dl=safeDownloadUrl(a.apkUrl)||safeDownloadUrl(a.downloadUrl);
+ return dl?`<a class="dl" href="${esc(dl)}" rel="noopener noreferrer">تحميل</a>`
+    :'<span class="dl disabled" aria-disabled="true">رابط غير متاح</span>';
+}
+function cardHtml(a){
+ return `<article class="card glass">
+  <div class="row">${iconHtml(a)}
+   <div><div class="name">${esc(a.name||'تطبيق')}</div><div class="meta">${metaHtml(a)}</div></div></div>
+  <div class="desc">${esc(a.description||'')}</div>
+  ${footHtml(a)}
+ </article>`;
+}
+function featuredHtml(a){
+ return `<article class="fcard glass">
+  <span class="badge">جديد</span>${iconHtml(a)}
+  <div class="name" style="font-size:22px">${esc(a.name||'تطبيق')}</div>
+  <div class="desc">${esc(a.description||'')}</div>
+  <div class="foot"><span class="meta">${metaHtml(a)}</span>${
+   (()=>{const dl=safeDownloadUrl(a.apkUrl)||safeDownloadUrl(a.downloadUrl);
+    return dl?`<a class="dl" href="${esc(dl)}" rel="noopener noreferrer">تحميل</a>`
+             :'<span class="dl disabled" aria-disabled="true">رابط غير متاح</span>';})()}</div>
+ </article>`;
+}
 function render(){
  const q=document.getElementById('q').value.trim();
- const rows=all.filter(a=>!q||(a.name+' '+(a.description||'')+' '+(a.category||'')).includes(q));
- document.getElementById('apps').innerHTML=rows.length?rows.map(a=>{
-  const icon=safeIconUrl(a.icon);
-  const dl=safeDownloadUrl(a.apkUrl)||safeDownloadUrl(a.downloadUrl);
-  return `
-  <article class="card">
-   <div class="row">${icon?`<img class="icon" src="${esc(icon)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="icon" aria-hidden="true"></div>'}
-    <div><div class="name">${esc(a.name)}</div><div class="meta">الإصدار ${esc(a.versionName||'')} · بناء ${esc(a.versionCode||'')}</div></div></div>
-   ${a.category?`<span class="chip">${esc(a.category)}</span>`:''}
-   <div class="desc">${esc(a.description||'')}</div>
-   ${a.notes?`<div class="meta">ما الجديد: ${esc(a.notes)}</div>`:''}
-   ${dl?`<a class="dl" href="${esc(dl)}" rel="noopener noreferrer">تحميل التطبيق</a>`:'<span class="dl disabled" aria-disabled="true">رابط غير متاح</span>'}
-  </article>`;}).join('')
-  :'<div class="empty">لا توجد تطبيقات منشورة بعد.<br>ستظهر هنا التطبيقات فور نشرها من APK Studio.</div>';
+ const sort=document.getElementById('sort').value;
+ let rows=all.filter(a=>(!cat||(a.category||'عام')===cat)
+  &&(!q||((a.name||'')+' '+(a.description||'')+' '+(a.category||'')).includes(q)));
+ rows=[...rows].sort(sort==='name'
+  ?(a,b)=>String(a.name||'').localeCompare(String(b.name||''),'ar')
+  :byNewest);
+ document.getElementById('apps').innerHTML=rows.length
+  ?rows.map(cardHtml).join('')
+  :(all.length
+    ?'<div class="empty glass">لا نتائج مطابقة.<br>جرّب كلمة أخرى أو تصنيفًا آخر.</div>'
+    :'<div class="empty glass">لا توجد تطبيقات منشورة بعد.<br>ستظهر هنا التطبيقات فور نشرها من APK Studio.</div>');
 }
-fetch('catalog.json',{cache:'no-store'}).then(r=>r.json()).then(data=>{
- const name=typeof data.store==='string'?data.store:(data.store&&data.store.name);
- if(name){document.getElementById('store-name').textContent=name;document.title=name;}
- all=(data.apps||[]).filter(a=>a.status!=='hidden');render();
-}).catch(()=>{document.getElementById('apps').innerHTML='<div class="empty">تعذر تحميل كتالوج المتجر حالياً.</div>';});
+function renderChips(){
+ const cats=[];
+ for(const a of all){const c=a.category||'عام';if(!cats.includes(c))cats.push(c);}
+ document.getElementById('stat-apps').textContent=all.length;
+ document.getElementById('stat-cats').textContent=cats.length;
+ const box=document.getElementById('chips');
+ box.innerHTML='';
+ const mk=(label,value)=>{
+  const b=document.createElement('button');
+  b.className='chip'+(cat===value?' on':'');
+  b.textContent=label;
+  b.onclick=()=>{cat=value;renderChips();render();};
+  box.appendChild(b);
+ };
+ mk('الكل','');
+ for(const c of cats)mk(c,c);
+}
+function renderFeatured(){
+ const latest=[...all].sort(byNewest).slice(0,3);
+ document.getElementById('feat-wrap').hidden=!latest.length;
+ document.getElementById('feat').innerHTML=latest.map(featuredHtml).join('');
+}
+fetch('catalog.json',{cache:'no-store'}).then(r=>{
+ if(!r.ok)throw new Error('catalog');
+ return r.json();
+}).then(data=>{
+ const store=(data&&typeof data.store==='object'&&data.store)?data.store:{};
+ const name=(typeof (data&&data.store)==='string'?data.store:store.name)||'';
+ const tag=store.description||store.tagline||'';
+ if(name){
+  document.getElementById('store-name').textContent=name;
+  document.title=name+' — متجر التطبيقات';
+  document.getElementById('store-mark').textContent=String(name).trim().charAt(0)||'م';
+  document.getElementById('store-foot').textContent=name+' · صُنع بواسطة APK Studio';
+ }
+ if(tag)document.getElementById('store-tag').textContent=tag;
+ all=((data&&data.apps)||[]).filter(a=>a&&a.status!=='hidden');
+ renderChips();renderFeatured();render();
+}).catch(()=>{
+ document.getElementById('apps').innerHTML=
+  '<div class="empty glass">تعذر تحميل كتالوج المتجر حاليًا.<br>تحقق من اتصالك ثم أعد تحميل الصفحة.</div>';
+});
 document.getElementById('q').addEventListener('input',render);
+document.getElementById('sort').addEventListener('change',render);
 </script>
 </body>
 </html>
