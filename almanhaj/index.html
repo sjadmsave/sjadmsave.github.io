@@ -1,110 +1,82 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#f9fbf8">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="المنهج، متجرك العربي لتطبيقات أندرويد. اكتشف التطبيقات، احفظ ما يعجبك، وحمّل الإصدارات المنشورة مباشرة.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="المنهج | متجر التطبيقات العربية">
-  <meta property="og:description" content="تطبيقات للمعرفة، وأدوات ليومك. اكتشفها في المنهج.">
-  <meta property="og:image" content="https://sjadmsave.github.io/almanhaj/icons/store-icon-512.png">
-  <link rel="canonical" href="https://sjadmsave.github.io/almanhaj/">
-  <link rel="icon" type="image/svg+xml" href="logo.svg">
-  <link rel="manifest" href="manifest.webmanifest">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script>try{var t=localStorage.getItem('almanhaj:theme:v1');document.documentElement.dataset.theme=t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}catch(e){}</script>
-  <link rel="stylesheet" href="assets/store.css">
-  <script src="assets/catalog-core.js" defer></script>
-  <script src="assets/store.js" defer></script>
-  <title>المنهج | متجر التطبيقات العربية</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9fbf8">
+<title>متجر التطبيقات</title>
+<style>
+:root{--bg:#f9fbf8;--card:#fff;--text:#17211a;--muted:#5c6b60;--line:#e2eae2;--accent:#1d7a4f;--accent2:#e7f4ec}
+@media(prefers-color-scheme:dark){:root{--bg:#0d120e;--card:#161d17;--text:#eef4ee;--muted:#a7b5a9;--line:#263128;--accent:#3fae74;--accent2:#1b2a20}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:28px 18px 14px;max-width:920px;margin:auto}
+h1{margin:0;font-size:30px}.sub{color:var(--muted);margin-top:6px}
+.search{max-width:920px;margin:8px auto;padding:0 18px}
+.search input{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);font-size:16px}
+main{max-width:920px;margin:auto;padding:14px 18px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.row{display:flex;gap:12px;align-items:center}.icon{width:58px;height:58px;border-radius:14px;object-fit:cover;background:var(--accent2)}
+.name{font-weight:700;font-size:18px}.meta{color:var(--muted);font-size:13px}
+.desc{color:var(--muted);line-height:1.7;flex:1}
+.chip{display:inline-block;background:var(--accent2);color:var(--accent);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700}
+.dl{display:block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px;border-radius:13px}
+.dl.disabled{background:var(--line);color:var(--muted);cursor:not-allowed}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px 10px;line-height:1.9}
+footer{text-align:center;color:var(--muted);padding:0 18px 30px;font-size:13px}
+</style>
 </head>
 <body>
-  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
-    <symbol id="i-apps" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
-    <symbol id="i-categories" viewBox="0 0 24 24"><path d="m7 3 4 7H3Z"/><rect x="14" y="3" width="7" height="7" rx="2"/><circle cx="6.5" cy="17.5" r="3.5"/><path d="m17.5 13 4.5 4.5-4.5 4.5-4.5-4.5Z"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.5 8.8c0 5.1-8.5 10.5-8.5 10.5S3.5 13.9 3.5 8.8a4.6 4.6 0 0 1 8.5-2.3 4.6 4.6 0 0 1 8.5 2.3Z"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.2"/></symbol>
-    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
-    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10m-7 6h4"/></symbol>
-    <symbol id="i-back" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7M17 12H3"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="m13 6-6 6 6 6M7 12h14"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.2 15.7A8.6 8.6 0 0 1 8.3 3.8 8.6 8.6 0 1 0 20.2 15.7Z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></symbol>
-    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v16M3 3c4 0 6 0 9 2 3-2 5-2 9-2v16c-4 0-6 0-9 2-3-2-5-2-9-2Z"/></symbol>
-    <symbol id="i-tools" viewBox="0 0 24 24"><path d="m15 3-3 3 1 4 4 1 3-3c1 5-3 8-7 6L6 21l-3-3 7-7c-2-4 1-8 5-8Z"/></symbol>
-    <symbol id="i-game" viewBox="0 0 24 24"><path d="M8 7h8c3 0 4 2 5 8 1 5-2 7-6 2H9c-4 5-7 3-6-2 1-6 2-8 5-8Z"/><path d="M6 12h5m-2.5-2.5v5m7.5-3h.1m2 3h.1"/></symbol>
-    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0 0 6M20 3v7h-7"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-  </svg>
-  <a class="skip-link" href="#content">تجاوز إلى التطبيقات</a>
-  <header class="app-bar">
-    <div class="shell app-bar-inner">
-      <a class="brand" href="#view=discover" data-view="discover" aria-label="المنهج، اكتشف التطبيقات"><img src="logo.svg" width="40" height="40" alt=""><span><strong>المنهج</strong><small>متجر التطبيقات العربية</small></span></a>
-      <form class="search-field" id="search-form" role="search"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="search" type="search" aria-label="ابحث في التطبيقات" placeholder="البحث عن تطبيقات" autocomplete="off" enterkeyhint="search" maxlength="150"><button id="clear-search" class="icon-button" type="button" aria-label="مسح البحث" hidden><svg aria-hidden="true"><use href="#i-close"/></svg></button></form>
-      <button id="theme-toggle" class="icon-button theme-toggle" type="button" aria-label="تفعيل المظهر الداكن"><svg aria-hidden="true"><use href="#i-moon"/></svg></button>
-    </div>
-  </header>
-  <div class="offline-banner" id="offline-banner" role="status" hidden>أنت غير متصل بالإنترنت. اتصل لتحديث التطبيقات وتنزيلها.</div>
-  <div class="workspace shell">
-    <nav class="main-nav" aria-label="التنقل الأساسي">
-      <a class="nav-item is-current" href="#view=discover" data-view="discover" aria-current="page"><span class="nav-icon"><svg aria-hidden="true"><use href="#i-apps"/></svg></span><span>التطبيقات</span></a>
-      <a class="nav-item" href="#view=categories" data-view="categories"><span class="nav-icon"><svg aria-hidden="true"><use href="#i-categories"/></svg></span><span>التصنيفات</span></a>
-      <a class="nav-item" href="#view=saved" data-view="saved"><span class="nav-icon"><svg aria-hidden="true"><use href="#i-heart"/></svg><span id="saved-badge" class="nav-badge" aria-hidden="true" hidden></span></span><span>المحفوظة</span></a>
-      <a class="nav-item" href="#view=about" data-view="about"><span class="nav-icon"><svg aria-hidden="true"><use href="#i-info"/></svg></span><span>عن المتجر</span></a>
-    </nav>
-    <main id="content">
-      <section id="catalog-view" aria-labelledby="page-title">
-        <div class="page-heading"><div><p class="eyebrow" id="page-kicker">اختياراتك تبدأ هنا</p><h1 id="page-title" tabindex="-1">تطبيقات تناسب يومك</h1></div><span class="catalog-total" id="total-count"></span></div>
-        <div class="category-scroll" id="filters" role="group" aria-label="تصفية حسب التصنيف"></div>
-        <section class="featured-section" id="featured-section" aria-labelledby="featured-title" hidden><div class="section-heading"><h2 id="featured-title">وصلت حديثًا</h2><button id="show-latest" class="text-button" type="button">عرض الكل <svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div><div class="featured-rail" id="featured-rail"></div></section>
-        <section class="app-list-section" aria-labelledby="list-title">
-          <div class="section-heading list-heading"><div><h2 id="list-title">اكتشف التطبيقات</h2><p id="result-summary" role="status" aria-live="polite">جارٍ تحميل التطبيقات…</p></div><button id="sort-open" class="sort-button" type="button" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-sort"/></svg><span id="sort-label">الأحدث</span></button></div>
-          <div class="active-filter" id="active-filter" hidden><span id="filter-description"></span><button id="clear-filters" class="text-button" type="button">مسح التصفية</button></div>
-          <div class="app-grid" id="cards" aria-busy="true"><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div></div>
-        </section>
-      </section>
-      <section id="categories-view" aria-labelledby="categories-title" hidden><div class="page-heading"><div><p class="eyebrow">مساحة لكل اهتمام</p><h1 id="categories-title" tabindex="-1">تصفح التصنيفات</h1><p>اعثر على ما يناسبك، حسب المجال.</p></div></div><div class="category-grid" id="category-grid"></div></section>
-      <section id="about-view" aria-labelledby="about-title" hidden>
-        <div class="page-heading"><div><p class="eyebrow">مساحة عربية للتطبيقات</p><h1 id="about-title" tabindex="-1">أهلًا بك في المنهج</h1></div></div>
-        <div class="about-identity"><img src="logo.svg" width="72" height="72" alt=""><div><h2>تطبيقات للمعرفة والحياة</h2><p>متجر عربي مستقل يجمع التطبيقات المنشورة، ويقرّبك مما تحتاجه في يومك.</p></div></div>
-        <div class="info-list">
-          <details open><summary>كيف أحمّل تطبيقًا؟<svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><ol><li>اختر التطبيق واطّلع على تفاصيله وإصداره.</li><li>اضغط «تحميل APK»، ثم افتح الملف بعد اكتمال التنزيل.</li><li>إذا طلب أندرويد إذن التثبيت، اسمح به للمصدر الذي تثق به ثم أكمل التثبيت.</li></ol><p>ملفات التطبيقات تُنزّل مباشرة من إصداراتها المنشورة على GitHub Releases.</p></details>
-          <details><summary>معلومات الإصدار والتحقق<svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><p>تجد في تفاصيل كل تطبيق رقم الإصدار وتاريخ النشر وملاحظات التحديث. ويمكنك نسخ بصمة ملف APK وبصمة شهادة التوقيع عند توفرهما ومقارنتهما بالملف الذي نزّلته.</p></details>
-          <details><summary>محفوظاتك وخصوصيتك<svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><p>تُحفظ قائمة التطبيقات المفضلة واختيار المظهر في هذا المتصفح على جهازك. لا تحتاج إلى إنشاء حساب. عند مسح بيانات الموقع تُحذف هذه التفضيلات. لا يستخدم المتجر أدوات تتبع أو إعلانات.</p></details>
-          <details><summary>إضافة المتجر إلى الشاشة الرئيسية<svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><p>افتح قائمة متصفحك واختر «إضافة إلى الشاشة الرئيسية» إذا كان الخيار متاحًا. سيبقى الاتصال بالإنترنت مطلوبًا لقراءة أحدث قائمة للتطبيقات وتنزيل ملفاتها.</p></details>
-        </div>
-        <p class="about-footer">المنهج · متجر التطبيقات العربية · <span id="year"></span></p>
-      </section>
-      <noscript><p class="no-script">فعّل JavaScript في متصفحك لعرض كتالوج التطبيقات والبحث والتحميل.</p></noscript>
-      <footer class="store-footer"><span>المنهج، مساحة لتطبيقاتك.</span><button class="text-button" id="refresh-catalog" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>تحديث القائمة</button></footer>
-    </main>
-  </div>
-  <dialog id="details-modal" class="bottom-sheet details-sheet" aria-labelledby="modal-name">
-    <div class="sheet-handle" aria-hidden="true"></div>
-    <header class="sheet-bar"><button id="modal-close" class="icon-button" type="button" aria-label="إغلاق التفاصيل"><svg aria-hidden="true"><use href="#i-back"/></svg></button><span>تفاصيل التطبيق</span><button id="modal-share" class="icon-button" type="button" aria-label="مشاركة رابط التطبيق"><svg aria-hidden="true"><use href="#i-share"/></svg></button></header>
-    <div class="sheet-content">
-      <div class="detail-identity"><img id="modal-icon" src="logo.svg" width="88" height="88" alt=""><div><span id="modal-category" class="mini-category"></span><h2 id="modal-name"></h2><span class="detail-platform">تطبيق أندرويد · APK</span></div></div>
-      <div class="detail-stats"><div><span>الإصدار</span><strong id="modal-version" dir="auto"></strong></div><div><span>آخر نشر</span><strong id="modal-date"></strong></div><div><span>التصنيف</span><strong id="modal-category-stat"></strong></div></div>
-      <section class="detail-section"><h3>عن هذا التطبيق</h3><p id="modal-description"></p></section><section class="detail-section"><h3>ما الجديد؟</h3><p id="modal-notes"></p></section>
-      <details class="technical-info"><summary>معلومات التطبيق والتحقق<svg aria-hidden="true"><use href="#i-arrow"/></svg></summary><dl>
-        <dt>اسم الحزمة</dt><dd id="modal-package" dir="ltr"></dd><dt>رمز الإصدار</dt><dd id="modal-code" dir="ltr"></dd>
-        <dt>بصمة الملف SHA-256</dt><dd><span id="modal-sha" dir="ltr"></span><button class="copy-button" data-copy="modal-sha" type="button">نسخ البصمة</button></dd>
-        <dt>بصمة شهادة التوقيع SHA-256</dt><dd><span id="modal-cert" dir="ltr"></span><button class="copy-button" data-copy="modal-cert" type="button">نسخ البصمة</button></dd>
-      </dl><p>بيانات الإصدار من سجل النشر. قارن البصمات بالملف بعد تنزيله للتحقق منه.</p><a id="modal-release" class="text-button" href="https://github.com" target="_blank" rel="noopener noreferrer">عرض صفحة الإصدار <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></details>
-      <p class="download-caption">تحميل مباشر من GitHub. افتح الملف بعد تنزيله لإكمال التثبيت.</p>
-      <p class="share-fallback" id="share-fallback" hidden><label for="share-url">رابط التطبيق</label><input id="share-url" type="text" readonly dir="ltr"></p>
-    </div>
-    <footer class="sheet-actions"><a id="modal-download" class="button primary-button" href="https://github.com" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-download"/></svg>تحميل APK</a><button id="modal-save" class="button tonal-button" type="button" aria-pressed="false"><svg aria-hidden="true"><use href="#i-heart"/></svg><span>حفظ التطبيق</span></button></footer>
-  </dialog>
-  <dialog id="sort-modal" class="bottom-sheet sort-sheet" aria-labelledby="sort-title"><div class="sheet-handle" aria-hidden="true"></div><header class="sheet-bar"><h2 id="sort-title">ترتيب التطبيقات</h2><button class="icon-button" id="sort-close" type="button" aria-label="إغلاق الترتيب"><svg aria-hidden="true"><use href="#i-close"/></svg></button></header><form id="sort-form"><label><input type="radio" name="sort" value="newest" checked><span>الأحدث نشرًا</span></label><label><input type="radio" name="sort" value="oldest"><span>الأقدم نشرًا</span></label><label><input type="radio" name="sort" value="name"><span>الاسم: أ – ي</span></label><label><input type="radio" name="sort" value="name-desc"><span>الاسم: ي – أ</span></label></form></dialog>
-  <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden></div>
+<header><h1 id="store-name">متجر التطبيقات</h1><div class="sub">تطبيقات أندرويد منشورة مباشرة من صاحب المتجر</div></header>
+<div class="search"><input id="q" type="search" placeholder="ابحث عن تطبيق"></div>
+<main id="apps"><div class="empty">جارٍ تحميل التطبيقات…</div></main>
+<footer>صُنع بواسطة APK Studio</footer>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// H10 — catalog fields are not trusted markup: a download link is shown
+// only as an absolute HTTPS URL without credentials, and an icon only as
+// absolute HTTPS or a same-origin relative path. javascript:, data:,
+// blob:, file:, protocol-relative and every other scheme never render.
+const safeDownloadUrl=v=>{
+ try{
+  const u=new URL(String(v??'').trim());
+  return u.protocol==='https:'&&u.hostname&&!u.username&&!u.password?u.href:'';
+ }catch(_){return '';}
+};
+const safeIconUrl=v=>{
+ const s=String(v??'').trim();
+ if(!s||s.startsWith('//')||s.includes('\\')||/[\u0000-\u001f\u007f<>"`]/.test(s))return '';
+ try{
+  const u=new URL(s);
+  return u.protocol==='https:'&&u.hostname&&!u.username&&!u.password?u.href:'';
+ }catch(_){
+  // Not absolute: accept only a same-origin relative path (no scheme).
+  return /^[a-z][a-z0-9+.-]*:/i.test(s)||s.startsWith('#')?'':s;
+ }
+};
+let all=[];
+function render(){
+ const q=document.getElementById('q').value.trim();
+ const rows=all.filter(a=>!q||(a.name+' '+(a.description||'')+' '+(a.category||'')).includes(q));
+ document.getElementById('apps').innerHTML=rows.length?rows.map(a=>{
+  const icon=safeIconUrl(a.icon);
+  const dl=safeDownloadUrl(a.apkUrl)||safeDownloadUrl(a.downloadUrl);
+  return `
+  <article class="card">
+   <div class="row">${icon?`<img class="icon" src="${esc(icon)}" alt="" onerror="this.style.visibility='hidden'">`:'<div class="icon" aria-hidden="true"></div>'}
+    <div><div class="name">${esc(a.name)}</div><div class="meta">الإصدار ${esc(a.versionName||'')} · بناء ${esc(a.versionCode||'')}</div></div></div>
+   ${a.category?`<span class="chip">${esc(a.category)}</span>`:''}
+   <div class="desc">${esc(a.description||'')}</div>
+   ${a.notes?`<div class="meta">ما الجديد: ${esc(a.notes)}</div>`:''}
+   ${dl?`<a class="dl" href="${esc(dl)}" rel="noopener noreferrer">تحميل التطبيق</a>`:'<span class="dl disabled" aria-disabled="true">رابط غير متاح</span>'}
+  </article>`;}).join('')
+  :'<div class="empty">لا توجد تطبيقات منشورة بعد.<br>ستظهر هنا التطبيقات فور نشرها من APK Studio.</div>';
+}
+fetch('catalog.json',{cache:'no-store'}).then(r=>r.json()).then(data=>{
+ const name=typeof data.store==='string'?data.store:(data.store&&data.store.name);
+ if(name){document.getElementById('store-name').textContent=name;document.title=name;}
+ all=(data.apps||[]).filter(a=>a.status!=='hidden');render();
+}).catch(()=>{document.getElementById('apps').innerHTML='<div class="empty">تعذر تحميل كتالوج المتجر حالياً.</div>';});
+document.getElementById('q').addEventListener('input',render);
+</script>
 </body>
 </html>
