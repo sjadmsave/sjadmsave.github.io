@@ -440,25 +440,6 @@
       "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-com-myapp-app394e585f-861bb793\/releases\/download\/v3\/app-release.apk"
     },
     {
-      "id": "sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80",
-      "owner": "sjadmsave",
-      "repo": "apkstudio-manhaj-alnoor-com-17410e80",
-      "tag": "v3",
-      "name": "منهج النور",
-      "description": "مكتبة كتب الشهيد السيد محمد محمد الصدر (قدس سره) للقراءة والبحث والسؤال من تراث الشهيد الصدر — مسائل وفتاوى طبقًا لفتاوى آية الله العظمى الشهيد السيد محمد الصدر",
-      "category": "أدوات",
-      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/sjadmsave-apkstudio-manhaj-alnoor-com-17410e80.png?v=7cd0c1e6fb95aa5d",
-      "status": "published",
-      "packageName": "manhaj.alnoor.com",
-      "versionCode": 3,
-      "versionName": "1.iq.1",
-      "sha256": "8a989e485e35ed39769ed68e82805982d77cbda532d15df0567b1c5b706c46d2",
-      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
-      "notes": "اصلاح مشاكل المساعد الذكي",
-      "publishedAt": "2026-12-28",
-      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80\/releases\/download\/v3\/app-release.apk"
-    },
-    {
       "id": "sjadmsave\/almanhaj-prayers-sejo-app",
       "owner": "sjadmsave",
       "repo": "almanhaj-prayers-sejo-app",
@@ -476,6 +457,25 @@
       "notes": "اصدار جديد",
       "publishedAt": "2026-12-31",
       "apkUrl": "https:\/\/github.com\/sjadmsave\/almanhaj-prayers-sejo-app\/releases\/download\/v35\/app-release.apk"
+    },
+    {
+      "id": "sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80",
+      "owner": "sjadmsave",
+      "repo": "apkstudio-manhaj-alnoor-com-17410e80",
+      "tag": "v4",
+      "name": "منهج النور",
+      "description": "مكتبة كتب الشهيد السيد محمد محمد الصدر (قدس سره) للقراءة والبحث والسؤال من تراث الشهيد الصدر — مسائل وفتاوى طبقًا لفتاوى آية الله العظمى الشهيد السيد محمد الصدر",
+      "category": "أدوات",
+      "icon": "https:\/\/sjadmsave.github.io\/almanhaj\/icons\/9-sjadmsave-apkstudio-manhaj-alnoor-com-17410e80.png?v=4cafc0d0d60a0b31",
+      "status": "published",
+      "packageName": "manhaj.alnoor.com",
+      "versionCode": 4,
+      "versionName": "1.iq.1",
+      "sha256": "e18ae9850341a803410a0695cab133a7c4ad92df00af22fdb70ff8402385c2da",
+      "certificateSha256": "06932619a8e6d0d6f1834c65b9dffe9fbe3652aa4eb23e13815f86da0a81719a",
+      "notes": "إصلاح البحث\nتحسين الأداء",
+      "publishedAt": "2027-01-01",
+      "apkUrl": "https:\/\/github.com\/sjadmsave\/apkstudio-manhaj-alnoor-com-17410e80\/releases\/download\/v4\/app-release.apk"
     }
   ]
 }
